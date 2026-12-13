@@ -6,7 +6,7 @@
   Keep these as your own real IDs; no tracking is sent while they are empty.
 */
 const FORMEN_GA_ID = 'G-VTPYQPJB02';
-const FORMEN_CLARITY_ID = '';
+const FORMEN_CLARITY_ID = 'zsmgayxagv';
 
 window.dataLayer = window.dataLayer || [];
 function gtag(){ dataLayer.push(arguments); }
