@@ -5,7 +5,7 @@
   3) Commit and push the changes to GitHub Pages.
   Keep these as your own real IDs; no tracking is sent while they are empty.
 */
-const FORMEN_GA_ID = '';
+const FORMEN_GA_ID = 'G-VTPYQPJB02';
 const FORMEN_CLARITY_ID = '';
 
 window.dataLayer = window.dataLayer || [];
