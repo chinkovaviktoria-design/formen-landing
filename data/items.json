@@ -1,0 +1,112 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Матова глина для укладки",
+      "price": 420,
+      "image": "products/clay.svg",
+      "category": "hair",
+      "featured": true,
+      "description": "Легка текстура та природна матовість для щоденного стайлінгу."
+    },
+    {
+      "id": 2,
+      "name": "Шампунь Daily Clean",
+      "price": 390,
+      "image": "products/shampoo.svg",
+      "category": "hair",
+      "featured": true,
+      "description": "Делікатне очищення волосся без відчуття сухості."
+    },
+    {
+      "id": 3,
+      "name": "Крем для укладки волосся",
+      "price": 450,
+      "image": "products/hair-cream.svg",
+      "category": "hair",
+      "featured": false,
+      "description": "Гнучка фіксація та охайна форма без склеювання."
+    },
+    {
+      "id": 4,
+      "name": "Олія для бороди",
+      "price": 360,
+      "image": "products/beard-oil.svg",
+      "category": "beard",
+      "featured": true,
+      "description": "Пом’якшує бороду та допомагає доглядати за шкірою."
+    },
+    {
+      "id": 5,
+      "name": "Бальзам для бороди",
+      "price": 410,
+      "image": "products/beard-balm.svg",
+      "category": "beard",
+      "featured": false,
+      "description": "Догляд і легке моделювання неслухняного волосся."
+    },
+    {
+      "id": 6,
+      "name": "Шампунь для бороди",
+      "price": 330,
+      "image": "products/beard-wash.svg",
+      "category": "beard",
+      "featured": false,
+      "description": "М’яко очищує бороду та залишає відчуття свіжості."
+    },
+    {
+      "id": 7,
+      "name": "Гель для вмивання",
+      "price": 340,
+      "image": "products/face-wash.svg",
+      "category": "face",
+      "featured": true,
+      "description": "Щоденне очищення обличчя від забруднень та надлишку себуму."
+    },
+    {
+      "id": 8,
+      "name": "Зволожувальний крем",
+      "price": 520,
+      "image": "products/moisturizer.svg",
+      "category": "face",
+      "featured": false,
+      "description": "Легка формула для комфортного щоденного догляду."
+    },
+    {
+      "id": 9,
+      "name": "Сироватка для обличчя",
+      "price": 590,
+      "image": "products/serum.svg",
+      "category": "face",
+      "featured": true,
+      "description": "Компактний етап догляду для свіжого вигляду шкіри."
+    },
+    {
+      "id": 10,
+      "name": "Гель для душу Cedar",
+      "price": 310,
+      "image": "products/body-wash.svg",
+      "category": "body",
+      "featured": false,
+      "description": "Очищення та свіжий деревний аромат на кожен день."
+    },
+    {
+      "id": 11,
+      "name": "Дезодорант Fresh",
+      "price": 280,
+      "image": "products/deodorant.svg",
+      "category": "body",
+      "featured": true,
+      "description": "Відчуття свіжості та комфорту протягом дня."
+    },
+    {
+      "id": 12,
+      "name": "Набір щоденного догляду",
+      "price": 1190,
+      "image": "products/set.svg",
+      "category": "sets",
+      "featured": true,
+      "description": "Добірка базових засобів FORMEN для щоденної рутини."
+    }
+  ]
+}
